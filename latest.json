@@ -1,24 +1,28 @@
 {
-  "version": "2.2.1",
-  "minVersion": "2.2.0",
-  "revokedLicenses": [],
-  "revokedMachines": [],
-  "announcement": "",
-  "publishedAt": "2026-12-04",
-  "releaseNotes": "• แก้ปัญหาค้างที่หน้าเมนู SERVER SELECTOR บนล็อบบี้เมื่อใช้ Proxy ช้า (ทั้งคอมและมือถือ):\n  - ปรับจังหวะการเปิดเมนูเลือกเซิร์ฟเวอร์ (รอ 3 วิหลังล็อกอิน, เว้นห่างรอบละ 4.5 วิ สูงสุด 4 ครั้ง) กันเปิดเมนูซ้อนหลายหน้าต่าง\n  - ปรับจังหวะคลิกเลือกโซน (รอ 1 วิหลังเมนูเปิด, คลิกซ้ำห่าง 5 วิ สูงสุด 3 ครั้ง) กันโดนเซิร์ฟตัด socketClosed\n  - หากยังไม่ย้ายโซนภายใน 12 วิหลังครบ 3 ครั้ง จะปิดเมนูแล้วเปิดใหม่ให้สะอาดอัตโนมัติ\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.1 .exe) และมือถือแอนดรอยด์ (v2.2.1 .apk)",
-  "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.1/AFKCRAFT-Rust.exe",
-  "windows": {
-    "version": "2.2.1",
-    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.1/AFKCRAFT-Rust.exe",
-    "sha256": "ab0e9bb44a1551a3a74f9fc9bdc022162d6c156c1bd28c5b7706f58bf440d1c5",
-    "sizeBytes": 5987328,
-    "fileName": "AFKCRAFT-Rust.exe"
-  },
-  "android": {
-    "version": "2.2.1",
-    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.1/AFKCRAFT-2.2.1.apk",
-    "sha256": "d72fda4c65ea9c0f83d73894f1a3c8b1d20911638c81f9ff7e659c1ef24b4351",
-    "sizeBytes": 12039248,
-    "fileName": "AFKCRAFT-2.2.1.apk"
-  }
+    "version":  "2.2.2",
+    "minVersion":  "2.2.0",
+    "revokedLicenses":  [
+
+                        ],
+    "revokedMachines":  [
+
+                        ],
+    "announcement":  "",
+    "publishedAt":  "2026-12-04",
+    "releaseNotes":  "• ปรับความเสถียรการเชื่อมต่อ Proxy และเข้าล็อบบี้ให้เร็วและแม่นยำขึ้น (ทั้ง PC และ Android):\n  - เปิดระบบคัดเลือก Proxy แบบแข่งความเร็ว 5 IP พร้อมกันตั้งแต่กดเริ่มบอท ไม่ล็อกค้างที่ IP ตัวแรกที่หมดอายุอีกต่อไป\n  - ลบ Proxy ที่หมดอายุ 2 ตัวบนสุดออกจากคลังในตัวและคลังออนไลน์ proxies.json (คงเหลือ 124 IP สด) และลด Timeout การเชื่อมต่อเหลือ 8 วินาทีเพื่อให้สลับ IP ไวขึ้น\n  - แก้จังหวะรอในล็อบบี้ให้รอครบ 3 วินาทีหลังล็อกอินจริง ไม่คลิกเปิดเมนูเลือกเซิร์ฟเวอร์ก่อนโหลด Hotbar เสร็จ\n  - รอให้เซิร์ฟเวอร์ส่งรายการไอเทมในเมนู SERVER SELECTOR (CONTAINER_SET_CONTENT) ครบก่อนคลิกเลือกโซน ทำให้ได้ state_id ที่ถูกต้องและเข้าโซนได้ตั้งแต่คลิกแรก\n  - ปรับลำดับช่องเข็มทิศเป็นช่อง 0 เป็นหลัก ไม่สลับหนีช่องก่อนเมนูเปิด\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.2 .exe) และมือถือแอนดรอยด์ (v2.2.2 .apk)",
+    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-Rust.exe",
+    "windows":  {
+                    "version":  "2.2.2",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-Rust.exe",
+                    "sha256":  "a657e42d6791bb4be0c4f4fc0beedd3bdc6ff1c8ba2942f1e664cb572f4a15f3",
+                    "sizeBytes":  5986816,
+                    "fileName":  "AFKCRAFT-Rust.exe"
+                },
+    "android":  {
+                    "version":  "2.2.2",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-2.2.2.apk",
+                    "sha256":  "2abca3537dcdadfc3a4f448a386bd2446c3e227b1788628d088bf331698cd594",
+                    "sizeBytes":  12035152,
+                    "fileName":  "AFKCRAFT-2.2.2.apk"
+                }
 }
