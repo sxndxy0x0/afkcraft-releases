@@ -1,24 +1,24 @@
 {
-  "version": "2.1.0",
-  "minVersion": "2.1.0",
+  "version": "2.2.0",
+  "minVersion": "2.2.0",
   "revokedLicenses": [],
   "revokedMachines": [],
   "announcement": "",
   "publishedAt": "2026-12-04",
-  "releaseNotes": "• ระบบ Proxy & ความเสถียรระดับใหม่ (ทั้งคอมและมือถือ):\n  - Live Remote Proxy Pool: ดึงลิสต์ Proxy สดจาก proxies.json บน GitHub อัตโนมัติตอนเปิดโปรแกรมและทุก 1 ชม. (ไม่ต้องอัปเดตแอปใหม่เมื่อ Proxy เปลี่ยน)\n  - Fastest-First Proxy Race: ยิงเทส Proxy 3 ตัวพร้อมกันแล้วหยิบตัวที่ตอบเร็วที่สุดเข้าเกมทันที\n  - Smart Staggered Reconnect: ทยอยต่อกลับทีละตัวเมื่อเซิร์ฟรีสตาร์ท/เน็ตกระตุก กันโดนเตะ logging in too fast\n• ฟีเจอร์ฟาร์ม & Automation ใหม่ครบชุด:\n  - ตั้งเวลารับ /itemmails อัตโนมัติ (รับครั้งแรกหลังเข้าเกม 15 วิ + วนรับทุก 5–180 นาที)\n  - Auto-Respawn + กลับ /home อัตโนมัติเมื่อบอทตาย พร้อมแจ้ง Discord\n  - Auto-Eat กินอาหารอัตโนมัติจากแถบถือเมื่อหิว\n  - Discord Hourly Summary ส่งสรุปยอดเงินรวมและสถานะบอททุกชั่วโมง\n• ระบบควบคุม & ความสะดวก:\n  - แถบประกาศถึงลูกค้าทุกคนแบบเรียลไทม์ (announcement ใน latest.json)\n  - รองรับจำกัดจำนวนบอทตามแพ็กเกจ License (maxBots)\n  - กดเริ่ม/หยุดบอทแยกตามกลุ่มที่เลือกได้ทันทีจากหน้า Dashboard\n  - กวาดลบไฟล์เวอร์ชันเก่าในเครื่องอัตโนมัติ (แคชอัปเดต, โฟลเดอร์โปรแกรม, Downloads, Desktop, Documents)",
-  "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.1.0/AFKCRAFT-Rust.exe",
+  "releaseNotes": "• เชื่อมต่อระบบ AFKCRAFT Admin Control Center แบบเรียลไทม์ (ทั้งคอมและมือถือ):\n  - ซิงก์สถานะเรียลไทม์ทุก 20 วินาที: รับประกาศแอดมิน, แจ้งเตือนเด้งหน้าจอ, โควตาบอท (maxBots), และคำสั่งควบคุมทันที\n  - ส่งแจ้งเตือน Error/หลุดจากเครื่องลูกค้าถึงแอดมินทันทีเพื่อช่วยแก้ปัญหาได้ไวขึ้น\n  - รองรับการดึง Log วินิจฉัยเมื่อมีปัญหา (ตัดรหัสผ่าน /login และ /register ออกอัตโนมัติเพื่อความปลอดภัย)\n• รวมฟีเจอร์ทั้งหมดจาก v2.1.0 (Live Proxy Pool 126 IP, Fastest-First Race, Auto-Itemmails, Auto-Respawn/Eat, Discord Hourly Summary, Group Controls)\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.0 .exe) และมือถือแอนดรอยด์ (v2.2.0 .apk)",
+  "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.0/AFKCRAFT-Rust.exe",
   "windows": {
-    "version": "2.1.0",
-    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.1.0/AFKCRAFT-Rust.exe",
-    "sha256": "baac674d926de47ffee67f3c018b68d31e080f06f890479bead95368b4632c4d",
-    "sizeBytes": 5967360,
+    "version": "2.2.0",
+    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.0/AFKCRAFT-Rust.exe",
+    "sha256": "044311857cb099db76a7e1f8017eba0b0867bff8b934b569fb733538567e84e2",
+    "sizeBytes": 5986816,
     "fileName": "AFKCRAFT-Rust.exe"
   },
   "android": {
-    "version": "2.1.0",
-    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.1.0/AFKCRAFT-2.1.0.apk",
-    "sha256": "7a7358e70c64e06672f46abbaac6b11f545d9e006f7a539c152be75848ea945e",
-    "sizeBytes": 11986000,
-    "fileName": "AFKCRAFT-2.1.0.apk"
+    "version": "2.2.0",
+    "downloadUrl": "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.0/AFKCRAFT-2.2.0.apk",
+    "sha256": "bb273d24de9b4d38977ed458d78fd080c27a324dc26771840fd8c0c946c6c6d4",
+    "sizeBytes": 12039248,
+    "fileName": "AFKCRAFT-2.2.0.apk"
   }
 }
