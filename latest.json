@@ -1,5 +1,5 @@
 {
-    "version":  "2.2.2",
+    "version":  "2.2.3",
     "minVersion":  "2.2.0",
     "revokedLicenses":  [
 
@@ -9,20 +9,20 @@
                         ],
     "announcement":  "",
     "publishedAt":  "2026-12-04",
-    "releaseNotes":  "• ปรับความเสถียรการเชื่อมต่อ Proxy และเข้าล็อบบี้ให้เร็วและแม่นยำขึ้น (ทั้ง PC และ Android):\n  - เปิดระบบคัดเลือก Proxy แบบแข่งความเร็ว 5 IP พร้อมกันตั้งแต่กดเริ่มบอท ไม่ล็อกค้างที่ IP ตัวแรกที่หมดอายุอีกต่อไป\n  - ลบ Proxy ที่หมดอายุ 2 ตัวบนสุดออกจากคลังในตัวและคลังออนไลน์ proxies.json (คงเหลือ 124 IP สด) และลด Timeout การเชื่อมต่อเหลือ 8 วินาทีเพื่อให้สลับ IP ไวขึ้น\n  - แก้จังหวะรอในล็อบบี้ให้รอครบ 3 วินาทีหลังล็อกอินจริง ไม่คลิกเปิดเมนูเลือกเซิร์ฟเวอร์ก่อนโหลด Hotbar เสร็จ\n  - รอให้เซิร์ฟเวอร์ส่งรายการไอเทมในเมนู SERVER SELECTOR (CONTAINER_SET_CONTENT) ครบก่อนคลิกเลือกโซน ทำให้ได้ state_id ที่ถูกต้องและเข้าโซนได้ตั้งแต่คลิกแรก\n  - ปรับลำดับช่องเข็มทิศเป็นช่อง 0 เป็นหลัก ไม่สลับหนีช่องก่อนเมนูเปิด\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.2 .exe) และมือถือแอนดรอยด์ (v2.2.2 .apk)",
-    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-Rust.exe",
+    "releaseNotes":  "• แก้ไขการบังคับใช้โควตาบอท (maxBots) จากแอดมินและ License Key ให้ทำงานทันทีแบบเรียลไทม์ (ทั้ง PC และ Android):\n  - เมื่อแอดมินปรับลดโควตาบอทในขณะที่บอทเปิดเกินจำนวนอยู่ ระบบจะสั่งหยุดบอทส่วนเกินออกทันทีอัตโนมัติ\n  - ล็อกตรวจสอบโควตาแบบ Atomic ใน BotManager.start_bot() ป้องกันกดเปิดหลายตัวพร้อมกันแล้วหลุดเกินโควตา\n  - ซิงก์สถานะกับ Admin Control Center ทันทีที่เปิดโปรแกรม (ไม่ต้องรอดีเลย์) และปรับรอบซิงก์เป็นทุก 15 วินาที\n  - เมื่อแอดมินปลดโควตา (ตั้งเป็น 0) ระบบจะคืนค่าโควตาตาม License Key เดิมให้ทันที\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.3 .exe) และมือถือแอนดรอยด์ (v2.2.3 .apk)",
+    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.3/AFKCRAFT-Rust.exe",
     "windows":  {
-                    "version":  "2.2.2",
-                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-Rust.exe",
-                    "sha256":  "a657e42d6791bb4be0c4f4fc0beedd3bdc6ff1c8ba2942f1e664cb572f4a15f3",
-                    "sizeBytes":  5986816,
+                    "version":  "2.2.3",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.3/AFKCRAFT-Rust.exe",
+                    "sha256":  "9a1b813f09472878f37ea5de63978101af3aa2116b08d738c237aca5acf24fd1",
+                    "sizeBytes":  5988864,
                     "fileName":  "AFKCRAFT-Rust.exe"
                 },
     "android":  {
-                    "version":  "2.2.2",
-                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.2/AFKCRAFT-2.2.2.apk",
-                    "sha256":  "2abca3537dcdadfc3a4f448a386bd2446c3e227b1788628d088bf331698cd594",
-                    "sizeBytes":  12035152,
-                    "fileName":  "AFKCRAFT-2.2.2.apk"
+                    "version":  "2.2.3",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.3/AFKCRAFT-2.2.3.apk",
+                    "sha256":  "44e9546e3ab580a473144d3880b4459bcfec638322e96f17be1df32269e846c8",
+                    "sizeBytes":  12039248,
+                    "fileName":  "AFKCRAFT-2.2.3.apk"
                 }
 }
