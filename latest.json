@@ -1,5 +1,5 @@
 {
-    "version":  "2.2.5",
+    "version":  "2.2.6",
     "minVersion":  "2.2.0",
     "revokedLicenses":  [
 
@@ -9,20 +9,20 @@
                         ],
     "announcement":  "",
     "publishedAt":  "2026-12-04",
-    "releaseNotes":  "• แก้บั๊กยิงเปิดเมนู SERVER SELECTOR ซ้ำ 3 ครั้งใน 1 วินาทีบนล็อบบี้ (ทั้ง PC และ Android):\n  - หยุดการรีเซ็ต lobby_attempt ซ้ำเมื่อข้อความต้อนรับของ SiamCraft ส่งมาหลายบรรทัด ทำให้หน้าต่าง #1 #2 #3 ไม่เด้งซ้อนทับกันอีกต่อไป\n  - ล็อกคูลดาวน์ 6.5 วินาทีก่อนเปิดเมนูซ้ำแบบบังคับทุกกรณี\n  - คัดกรองและลบ Proxy ที่ตาย/ไม่เสถียร 9 ตัวบนสุด (รวม 43.161.205.36:80) ออกจากทั้งตัวแอปและคลังออนไลน์ proxies.json (คงเหลือ 113 IP สดที่ผ่านการเช็กปิงจริงกับ play.siamcraft.net)\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.5 .exe) และมือถือแอนดรอยด์ (v2.2.5 .apk)",
-    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.5/AFKCRAFT-Rust.exe",
+    "releaseNotes":  "• ปรับจูนการรับส่งแพ็กเก็ตและคลัง SOCKS5 ป้องกันหลุด disconnect.timeout ช่วงวาร์ป /home AFK (ทั้ง PC และ Android):\n  - เปิด TCP_NODELAY บนซ็อกเก็ตบอท ส่ง KEEP_ALIVE และ ACCEPT_TELEPORTATION ทันทีไม่ค้างบัฟเฟอร์\n  - ปรับ view_distance เป็น 2 (25 chunks) และ CHUNK_BATCH_RECEIVED เป็น 1 chunk/tick ลดทราฟฟิกบน Proxy ช้าลงครึ่งหนึ่ง กันเซิร์ฟเตะ disconnect.timeout\n  - ฝังคลัง 66 Proxy สด (SOCKS5 53 ตัวขึ้นก่อนทั้งหมด ตรงกับ proxies.json ออนไลน์) ลดโอกาสเจอ HTTP Proxy ที่ตัดสายทุก 8–12 วินาที\n• อัปเดตพร้อมกันทั้งคอมพิวเตอร์ (v2.2.6 .exe) และมือถือแอนดรอยด์ (v2.2.6 .apk)",
+    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.6/AFKCRAFT-Rust.exe",
     "windows":  {
-                    "version":  "2.2.5",
-                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.5/AFKCRAFT-Rust.exe",
-                    "sha256":  "f49bf53ccf351c7975d6ce9daa54de2ee03e8067fb86329a08b93dce14151109",
+                    "version":  "2.2.6",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.6/AFKCRAFT-Rust.exe",
+                    "sha256":  "e9010f955a3341764c87c81029dd7d37ee27958cd7694600d4cd0783af01539f",
                     "sizeBytes":  5988864,
                     "fileName":  "AFKCRAFT-Rust.exe"
                 },
     "android":  {
-                    "version":  "2.2.5",
-                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.5/AFKCRAFT-2.2.5.apk",
-                    "sha256":  "1ad46451c3096331857c9fec27bc87a93b0f196a0075a350d143f79e7403a79e",
+                    "version":  "2.2.6",
+                    "downloadUrl":  "https://github.com/sxndxy0x0/afkcraft-releases/releases/download/v2.2.6/AFKCRAFT-2.2.6.apk",
+                    "sha256":  "0bb363b128e8a19b4ca8f8eb914d9ec2c962bd7a15982eb3029518149387c014",
                     "sizeBytes":  12039248,
-                    "fileName":  "AFKCRAFT-2.2.5.apk"
+                    "fileName":  "AFKCRAFT-2.2.6.apk"
                 }
 }
